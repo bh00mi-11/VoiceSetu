@@ -1,0 +1,326 @@
+[
+  {
+    "intent": "check_installment_status",
+    "scheme": "PM Kisan",
+    "title": "Check PM Kisan Installment Status",
+    "description": "You can check whether your PM Kisan installment has been credited by visiting the official PM Kisan portal.",
+    "steps": [
+      "Visit pmkisan.gov.in",
+      "Click on 'Beneficiary Status'",
+      "Enter your Aadhaar number, Account number, or Mobile number",
+      "Click 'Get Data' to view your installment details",
+      "All credited installments will be shown with dates and amounts"
+    ],
+    "documents_required": [],
+    "official_link": "https://pmkisan.gov.in/BeneficiaryStatus.aspx"
+  },
+  {
+    "intent": "register_pmkisan",
+    "scheme": "PM Kisan",
+    "title": "Register for PM Kisan Scheme",
+    "description": "Eligible farmers can register themselves on the PM Kisan portal to receive Rs. 6000 per year in three installments.",
+    "steps": [
+      "Visit pmkisan.gov.in",
+      "Click on 'Farmer Corner'",
+      "Select 'New Farmer Registration'",
+      "Choose Rural or Urban Farmer",
+      "Enter Aadhaar number and select your State",
+      "Fill in personal, bank, and land details",
+      "Submit the form — verification will be done by your local patwari or tehsildar"
+    ],
+    "documents_required": [
+      "Aadhaar card",
+      "Bank passbook (account number and IFSC code)",
+      "Land ownership documents (7/12 extract or Khasra-Khatauni)",
+      "Mobile number linked to Aadhaar"
+    ],
+    "official_link": "https://pmkisan.gov.in/RegistrationForm.aspx"
+  },
+  {
+    "intent": "beneficiary_list_pmkisan",
+    "scheme": "PM Kisan",
+    "title": "Check PM Kisan Beneficiary List",
+    "description": "You can check the list of PM Kisan beneficiaries in your village or district on the official portal.",
+    "steps": [
+      "Visit pmkisan.gov.in",
+      "Click on 'Farmer Corner'",
+      "Select 'Beneficiary List'",
+      "Choose your State, District, Sub-District, Block, and Village",
+      "Click 'Get Report' to view the complete beneficiary list for your village"
+    ],
+    "documents_required": [],
+    "official_link": "https://pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx"
+  },
+  {
+    "intent": "eligibility_pmkisan",
+    "scheme": "PM Kisan",
+    "title": "PM Kisan Eligibility Criteria",
+    "description": "PM Kisan is available to all small and marginal farmer families who own cultivable land.",
+    "steps": [
+      "You must be a farmer who owns cultivable agricultural land",
+      "Your family should not have any member who is a current or former government employee (Class I/II)",
+      "You should not be a current or former MP, MLA, or Mayor",
+      "You should not be a professional (doctor, engineer, lawyer, CA) or income tax payer",
+      "Institutional landholders are not eligible"
+    ],
+    "documents_required": [
+      "Aadhaar card",
+      "Land records proving ownership",
+      "Bank account details"
+    ],
+    "official_link": "https://pmkisan.gov.in"
+  },
+  {
+    "intent": "documents_pmkisan",
+    "scheme": "PM Kisan",
+    "title": "Documents Required for PM Kisan",
+    "description": "The following documents are needed to register or verify your PM Kisan application.",
+    "steps": [
+      "Keep all documents ready before starting registration",
+      "Ensure your Aadhaar is linked to your bank account",
+      "Land records must be in your name or your family's name",
+      "Upload or submit documents at your local Common Service Centre (CSC) if needed"
+    ],
+    "documents_required": [
+      "Aadhaar card (mandatory)",
+      "Bank passbook with account number and IFSC",
+      "Land ownership document (7/12 Utara or Khasra-Khatauni)",
+      "Mobile number",
+      "Passport-size photograph"
+    ],
+    "official_link": "https://pmkisan.gov.in"
+  },
+  {
+    "intent": "update_aadhaar_pmkisan",
+    "scheme": "PM Kisan",
+    "title": "Update Aadhaar in PM Kisan",
+    "description": "If your Aadhaar number is not linked or has errors in your PM Kisan account, you can update it through the portal or your local CSC.",
+    "steps": [
+      "Visit pmkisan.gov.in",
+      "Click on 'Farmer Corner'",
+      "Select 'Edit Aadhaar Failure Records'",
+      "Enter your Aadhaar number and captcha",
+      "Update your correct Aadhaar details",
+      "Alternatively, visit your nearest Common Service Centre (CSC) for assisted update"
+    ],
+    "documents_required": [
+      "Aadhaar card",
+      "Registered mobile number"
+    ],
+    "official_link": "https://pmkisan.gov.in/UpdateAadharNoByFarmer.aspx"
+  },
+  {
+    "intent": "apply_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": "How to Apply for Ladki Bahin Yojana",
+    "description": "Mukhyamantri Majhi Ladki Bahin Yojana provides Rs. 1500 per month to eligible women in Maharashtra. Applications can be submitted online or at Anganwadi centres.",
+    "steps": [
+      "Visit nari.maharashtra.gov.in or use the Nari Shakti Doot app",
+      "Register with your mobile number",
+      "Fill in the application form with personal and bank details",
+      "Upload required documents",
+      "Submit the form — you will receive an application reference number",
+      "Alternatively, visit your nearest Anganwadi centre or Seva Kendra for offline application"
+    ],
+    "documents_required": [
+      "Aadhaar card",
+      "Bank passbook",
+      "Domicile/residence proof (Maharashtra)",
+      "Yellow or Orange ration card (preferred)",
+      "Passport-size photograph",
+      "Age proof (birth certificate or school certificate)"
+    ],
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "eligibility_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": "Eligibility for Ladki Bahin Yojana",
+    "description": "To receive Rs. 1500 per month under this scheme, women must meet the following eligibility criteria.",
+    "steps": [
+      "You must be a woman aged between 21 and 65 years",
+      "You must be a resident of Maharashtra",
+      "Your family's annual income must be below Rs. 2.5 lakh",
+      "You must not be a government employee or income tax payer",
+      "You must have a valid Aadhaar-linked bank account",
+      "Women with Yellow, Orange, or White (non-APL) ration cards are eligible"
+    ],
+    "documents_required": [],
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "documents_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": "Documents Required for Ladki Bahin Yojana",
+    "description": "Keep the following documents ready before applying for Ladki Bahin Yojana.",
+    "steps": [
+      "Ensure Aadhaar is linked to your bank account before applying",
+      "Domicile certificate must confirm Maharashtra residency",
+      "Ration card determines priority category"
+    ],
+    "documents_required": [
+      "Aadhaar card (mandatory)",
+      "Bank passbook (Aadhaar-linked account)",
+      "Maharashtra domicile certificate or residence proof",
+      "Ration card (Yellow/Orange preferred)",
+      "Income certificate (below Rs. 2.5 lakh annually)",
+      "Age proof",
+      "Passport-size photograph"
+    ],
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "status_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": "Check Ladki Bahin Application Status",
+    "description": "You can check your Ladki Bahin Yojana application status online through the official portal or the Nari Shakti Doot app.",
+    "steps": [
+      "Visit nari.maharashtra.gov.in",
+      "Click on 'Application Status'",
+      "Enter your registered mobile number or application reference number",
+      "Submit to view your current application status",
+      "If approved, the amount will be credited directly to your Aadhaar-linked bank account"
+    ],
+    "documents_required": [],
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "benefits_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": "Benefits of Ladki Bahin Yojana",
+    "description": "Mukhyamantri Majhi Ladki Bahin Yojana provides direct financial assistance to eligible women in Maharashtra.",
+    "steps": [
+      "Eligible women receive Rs. 1500 per month directly to their bank account",
+      "Amount is transferred via Direct Benefit Transfer (DBT)",
+      "Payment is made every month after successful verification",
+      "No middleman — money goes directly to your Aadhaar-linked account"
+    ],
+    "documents_required": [],
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "last_date_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": "Last Date to Apply for Ladki Bahin Yojana",
+    "description": "The application window for Ladki Bahin Yojana is announced by the Maharashtra government periodically. Check the official portal for the latest deadline.",
+    "steps": [
+      "Visit nari.maharashtra.gov.in for the latest application dates",
+      "The scheme was launched in 2024 — applications are accepted in batches",
+      "If the portal is open, apply immediately to avoid missing the window",
+      "For offline applications, visit your nearest Anganwadi or Seva Kendra and check current dates"
+    ],
+    "documents_required": [],
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "apply_subsidy_mahadbt",
+    "scheme": "MahaDBT",
+    "title": "How to Apply for Subsidy on MahaDBT",
+    "description": "MahaDBT (Maharashtra Direct Benefit Transfer) allows farmers to apply for agricultural subsidies online for equipment, seeds, irrigation, and more.",
+    "steps": [
+      "Visit mahadbt.maharashtra.gov.in",
+      "Register with your Aadhaar number and mobile number",
+      "Login to your MahaDBT account",
+      "Click on 'Farmer Schemes' and select the subsidy you want to apply for",
+      "Fill in the application form with land, bank, and personal details",
+      "Upload required documents",
+      "Submit and note your application reference number"
+    ],
+    "documents_required": [
+      "Aadhaar card",
+      "7/12 land extract",
+      "8A land record",
+      "Bank passbook",
+      "Caste certificate (if applicable)",
+      "Quotation from registered supplier (for equipment subsidies)"
+    ],
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  },
+  {
+    "intent": "subsidy_status_mahadbt",
+    "scheme": "MahaDBT",
+    "title": "Check MahaDBT Subsidy Application Status",
+    "description": "You can track the status of your MahaDBT subsidy application after submission.",
+    "steps": [
+      "Visit mahadbt.maharashtra.gov.in",
+      "Login with your registered mobile number and password",
+      "Go to 'Application Status' or 'My Applications'",
+      "Select the scheme you applied for",
+      "View current status — Pending, Under Review, Approved, or Disbursed"
+    ],
+    "documents_required": [],
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  },
+  {
+    "intent": "eligibility_mahadbt",
+    "scheme": "MahaDBT",
+    "title": "MahaDBT Subsidy Eligibility",
+    "description": "Eligibility varies by scheme on MahaDBT, but the following general criteria apply to most farmer subsidy schemes.",
+    "steps": [
+      "You must be a registered farmer in Maharashtra",
+      "You must own agricultural land (7/12 extract required)",
+      "Your Aadhaar must be linked to your bank account",
+      "Specific schemes may have caste, income, or land size requirements",
+      "You must not have received a similar subsidy in the past (varies by scheme)"
+    ],
+    "documents_required": [],
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  },
+  {
+    "intent": "documents_mahadbt",
+    "scheme": "MahaDBT",
+    "title": "Documents Required for MahaDBT",
+    "description": "The following documents are generally required for applying to any farmer subsidy on MahaDBT.",
+    "steps": [
+      "Keep all documents scanned and ready before starting the application",
+      "Documents must be uploaded in JPG or PDF format",
+      "File size should be under 200KB per document"
+    ],
+    "documents_required": [
+      "Aadhaar card",
+      "7/12 land extract (Satbara Utara)",
+      "8A land record",
+      "Bank passbook (with IFSC and account number)",
+      "Caste certificate (SC/ST/OBC applicants)",
+      "Income certificate (if required by specific scheme)",
+      "Supplier quotation (for machinery/equipment subsidy)",
+      "Passport-size photograph"
+    ],
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  },
+  {
+    "intent": "scheme_information_mahadbt",
+    "scheme": "MahaDBT",
+    "title": "Schemes Available on MahaDBT Portal",
+    "description": "MahaDBT provides access to multiple government subsidy schemes for farmers in Maharashtra under various departments.",
+    "steps": [
+      "Visit mahadbt.maharashtra.gov.in",
+      "Click on 'Farmer Schemes' to see the full list",
+      "Schemes include subsidies for: agricultural equipment, drip/sprinkler irrigation, seeds, fertilizers, greenhouses, and more",
+      "Each scheme has separate eligibility and document requirements",
+      "You can apply for multiple schemes if you meet individual criteria"
+    ],
+    "documents_required": [],
+    "official_link": "https://mahadbt.maharashtra.gov.in/Farmer/schemeDetails"
+  },
+  {
+    "intent": "login_help_mahadbt",
+    "scheme": "MahaDBT",
+    "title": "Login Help for MahaDBT Portal",
+    "description": "If you are unable to login to MahaDBT, follow these steps to recover your account or reset your password.",
+    "steps": [
+      "Visit mahadbt.maharashtra.gov.in",
+      "Click on 'Login' and then 'Forgot Password'",
+      "Enter your registered mobile number or Aadhaar number",
+      "An OTP will be sent to your registered mobile number",
+      "Enter the OTP and set a new password",
+      "If your mobile number has changed, visit your nearest CSC or Agriculture office for account recovery",
+      "For new registration, click 'New Applicant Registration' on the homepage"
+    ],
+    "documents_required": [
+      "Registered mobile number",
+      "Aadhaar number"
+    ],
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  }
+]

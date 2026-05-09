@@ -1,0 +1,395 @@
+/* ── Keyframes ─────────────────────────────────────────────────────────────── */
+@keyframes pulse-ring {
+  0%   { transform: scale(1);   opacity: .7; }
+  50%  { transform: scale(1.5); opacity: .15; }
+  100% { transform: scale(1);   opacity: .7; }
+}
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%      { transform: translateY(-6px); }
+}
+@keyframes slideInRight {
+  from { transform: translateX(120%); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+@keyframes slideOutRight {
+  from { transform: translateX(0); opacity: 1; }
+  to   { transform: translateX(120%); opacity: 0; }
+}
+@keyframes typingBounce {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-8px); }
+}
+@keyframes waveBar {
+  0%, 100% { transform: scaleY(0.4); }
+  50%      { transform: scaleY(1); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes chipPop {
+  0%   { opacity: 0; transform: scale(0.8) translateY(10px); }
+  60%  { transform: scale(1.04) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ── Scroll reveal ─────────────────────────────────────────────────────────── */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.55s cubic-bezier(.22,1,.36,1), transform 0.55s cubic-bezier(.22,1,.36,1);
+}
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Base resets ───────────────────────────────────────────────────────────── */
+.result-card { animation: fadeUp 0.45s cubic-bezier(.22,1,.36,1) forwards; }
+
+/* ── Mic button ────────────────────────────────────────────────────────────── */
+.mic-btn {
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+.mic-btn:hover:not(:disabled) { transform: scale(1.06); }
+.mic-btn:active:not(:disabled) { transform: scale(0.95); }
+
+/* ── Glass card ────────────────────────────────────────────────────────────── */
+.glass-card {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 16px;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+.glass-card:hover {
+  transform: translateY(-2px);
+}
+
+/* ── Language button ───────────────────────────────────────────────────────── */
+.lang-btn {
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(.22,1,.36,1);
+  outline: none;
+  font-family: inherit;
+}
+.lang-btn:hover { border-color: #f97316; }
+.lang-btn.active {
+  border-color: #f97316;
+  background: linear-gradient(135deg, rgba(249,115,22,0.08), rgba(234,88,12,0.05));
+  box-shadow: 0 0 0 3px rgba(249,115,22,0.12);
+}
+
+/* ── Text input ────────────────────────────────────────────────────────────── */
+.text-input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  border: 1.5px solid var(--border);
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.text-input:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249,115,22,0.10);
+}
+.text-input::placeholder { color: #94a3b8; }
+
+/* ── Send button ───────────────────────────────────────────────────────────── */
+.send-btn {
+  padding: 14px 24px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1e3a5f, #0f2844);
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s;
+  letter-spacing: 0.3px;
+}
+.send-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #264d73, #1a3d5c);
+  box-shadow: 0 4px 16px rgba(30,58,95,0.3);
+}
+.send-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* ── Step badge ────────────────────────────────────────────────────────────── */
+.step-badge {
+  width: 28px; height: 28px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700; flex-shrink: 0;
+  color: white;
+}
+
+/* ── Tricolor bar ──────────────────────────────────────────────────────────── */
+.tricolor-bar {
+  height: 4px;
+  background: linear-gradient(90deg, #FF9933 33%, #FFFFFF 33%, #FFFFFF 66%, #138808 66%);
+}
+
+/* ── Toast notifications ───────────────────────────────────────────────────── */
+.toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+.toast {
+  pointer-events: auto;
+  padding: 14px 20px;
+  border-radius: 14px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  animation: slideInRight 0.35s cubic-bezier(.22,1,.36,1) forwards;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  max-width: 380px;
+  line-height: 1.5;
+}
+.toast.exiting {
+  animation: slideOutRight 0.3s ease-in forwards;
+}
+.toast-error {
+  background: rgba(220,38,38,0.12);
+  border: 1px solid rgba(220,38,38,0.25);
+  color: #dc2626;
+}
+.toast-warning {
+  background: rgba(217,119,6,0.12);
+  border: 1px solid rgba(217,119,6,0.25);
+  color: #d97706;
+}
+.toast-success {
+  background: rgba(22,163,74,0.12);
+  border: 1px solid rgba(22,163,74,0.25);
+  color: #16a34a;
+}
+.toast-info {
+  background: rgba(37,99,235,0.12);
+  border: 1px solid rgba(37,99,235,0.25);
+  color: #2563eb;
+}
+
+/* ── Skeleton loading ──────────────────────────────────────────────────────── */
+.skeleton-line {
+  border-radius: 6px;
+  background: linear-gradient(90deg, var(--skel-base) 25%, var(--skel-shine) 50%, var(--skel-base) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* ── Typing indicator ──────────────────────────────────────────────────────── */
+.typing-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #f97316;
+  animation: typingBounce 1.2s ease-in-out infinite;
+}
+
+/* ── Waveform player ───────────────────────────────────────────────────────── */
+.wave-bar {
+  width: 3px;
+  border-radius: 2px;
+  transition: height 0.15s ease, background 0.2s;
+  transform-origin: bottom;
+}
+.wave-bar.playing {
+  animation: waveBar 0.5s ease-in-out infinite;
+}
+.wave-play-btn {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.wave-play-btn:hover {
+  transform: scale(1.08);
+}
+.wave-progress-bar {
+  position: absolute;
+  bottom: 0; left: 0;
+  height: 3px;
+  border-radius: 2px;
+  background: #f97316;
+  transition: width 0.1s linear;
+}
+
+/* ── Scheme cards ──────────────────────────────────────────────────────────── */
+.scheme-card {
+  border-radius: 16px;
+  padding: 24px 18px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(.22,1,.36,1);
+  border: 1.5px solid transparent;
+  animation: scaleIn 0.4s cubic-bezier(.22,1,.36,1) forwards;
+}
+.scheme-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--scheme-color, #f97316);
+}
+
+/* ── Quick question chips ──────────────────────────────────────────────────── */
+.quick-chip {
+  padding: 10px 18px;
+  border-radius: 24px;
+  border: 1.5px solid var(--border);
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(.22,1,.36,1);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.quick-chip:hover {
+  border-color: #f97316;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(249,115,22,0.12);
+}
+
+/* ── Chat message bubbles ──────────────────────────────────────────────────── */
+.user-bubble {
+  max-width: 80%;
+  margin-left: auto;
+  padding: 12px 18px;
+  border-radius: 18px 18px 4px 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  animation: slideUp 0.35s cubic-bezier(.22,1,.36,1) forwards;
+}
+.assistant-card {
+  animation: slideUp 0.4s cubic-bezier(.22,1,.36,1) forwards;
+}
+
+/* ── Dark mode overrides ───────────────────────────────────────────────────── */
+.dark .toast-error {
+  background: rgba(220,38,38,0.18);
+  color: #f87171;
+}
+.dark .toast-warning {
+  background: rgba(217,119,6,0.18);
+  color: #fbbf24;
+}
+.dark .toast-success {
+  background: rgba(22,163,74,0.18);
+  color: #4ade80;
+}
+.dark .toast-info {
+  background: rgba(37,99,235,0.18);
+  color: #60a5fa;
+}
+
+/* ── Font size toggle ──────────────────────────────────────────────────────── */
+.font-toggle {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+.font-toggle button {
+  border: none;
+  padding: 4px 8px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 600;
+  background: transparent;
+  color: rgba(255,255,255,0.5);
+}
+.font-toggle button.active {
+  background: rgba(255,255,255,0.15);
+  color: #ffffff;
+}
+.font-toggle button:hover:not(.active) {
+  color: rgba(255,255,255,0.8);
+}
+
+/* ── Theme toggle ──────────────────────────────────────────────────────────── */
+.theme-toggle {
+  width: 36px; height: 36px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: all 0.3s;
+}
+.theme-toggle:hover {
+  background: rgba(255,255,255,0.1);
+  transform: rotate(20deg);
+}
+
+/* ── Scrollbar styling ─────────────────────────────────────────────────────── */
+.chat-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.chat-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.chat-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148,163,184,0.3);
+  border-radius: 3px;
+}
+.chat-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148,163,184,0.5);
+}
+
+/* ── Responsive ────────────────────────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .scheme-grid { grid-template-columns: 1fr !important; }
+  .user-bubble { max-width: 92%; }
+  .quick-chips-row { flex-wrap: wrap !important; }
+  .toast { max-width: 90vw; }
+}

@@ -1,0 +1,15 @@
+import pandas as pd
+from collections import Counter
+
+df = pd.read_csv("../dataset/intent_dataset.csv")
+
+# Check how many unique sentences per intent per language
+counts = df.groupby(['intent','Language'])['sentence'].nunique()
+print(counts)
+print("\nAny below 30?", (counts < 30).any())
+
+# Check for near-duplicates (same first 5 words)
+df['prefix'] = df['sentence'].str.split().str[:5].str.join(' ').str.lower()
+dups = df[df.duplicated(subset=['intent','prefix'], keep=False)]
+print(f"\nNear-duplicate prefixes: {len(dups)}")
+print(dups[['intent','Language','sentence']].head(20))

@@ -1,0 +1,272 @@
+[
+  {
+    "intent": "check_installment_status",
+    "scheme": "PM Kisan",
+    "title": { "english": "Check PM Kisan Installment Status", "hindi": "PM किसान किस्त की स्थिति जांचें", "marathi": "PM किसान हप्त्याची स्थिती तपासा" },
+    "description": { "english": "You can check whether your PM Kisan installment has been credited by visiting the official PM Kisan portal.", "hindi": "आप PM किसान की आधिकारिक वेबसाइट पर जाकर देख सकते हैं कि आपकी किस्त जमा हुई है या नहीं।", "marathi": "PM किसानच्या अधिकृत वेबसाइटवर जाऊन तुमचा हप्ता जमा झाला आहे का ते तपासता येते." },
+    "steps": {
+      "english": ["Visit pmkisan.gov.in", "Click on 'Beneficiary Status'", "Enter your Aadhaar number, Account number, or Mobile number", "Click 'Get Data' to view your installment details", "All credited installments will be shown with dates and amounts"],
+      "hindi": ["pmkisan.gov.in पर जाएं", "'लाभार्थी स्थिति' पर क्लिक करें", "अपना आधार नंबर, खाता नंबर या मोबाइल नंबर दर्ज करें", "'डेटा प्राप्त करें' पर क्लिक करें", "सभी जमा की गई किस्तें तारीख और राशि के साथ दिखाई देंगी"],
+      "marathi": ["pmkisan.gov.in वर जा", "'लाभार्थी स्थिती' वर क्लिक करा", "तुमचा आधार क्रमांक, खाते क्रमांक किंवा मोबाइल क्रमांक टाका", "'माहिती मिळवा' वर क्लिक करा", "सर्व जमा झालेले हप्ते तारीख आणि रकमेसह दिसतील"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://pmkisan.gov.in/BeneficiaryStatus.aspx"
+  },
+  {
+    "intent": "register_pmkisan",
+    "scheme": "PM Kisan",
+    "title": { "english": "Register for PM Kisan Scheme", "hindi": "PM किसान योजना में पंजीकरण करें", "marathi": "PM किसान योजनेत नोंदणी करा" },
+    "description": { "english": "Eligible farmers can register on the PM Kisan portal to receive Rs. 6000 per year in three installments.", "hindi": "पात्र किसान PM किसान पोर्टल पर पंजीकरण करके प्रति वर्ष तीन किस्तों में 6000 रुपये प्राप्त कर सकते हैं।", "marathi": "पात्र शेतकरी PM किसान पोर्टलवर नोंदणी करून वर्षाला तीन हप्त्यांमध्ये 6000 रुपये मिळवू शकतात." },
+    "steps": {
+      "english": ["Visit pmkisan.gov.in", "Click on 'Farmer Corner'", "Select 'New Farmer Registration'", "Choose Rural or Urban Farmer", "Enter Aadhaar number and select your State", "Fill in personal, bank, and land details", "Submit the form — verification will be done by your local patwari or tehsildar"],
+      "hindi": ["pmkisan.gov.in पर जाएं", "'किसान कोना' पर क्लिक करें", "'नया किसान पंजीकरण' चुनें", "ग्रामीण या शहरी किसान चुनें", "आधार नंबर दर्ज करें और अपना राज्य चुनें", "व्यक्तिगत, बैंक और जमीन की जानकारी भरें", "फॉर्म जमा करें — सत्यापन स्थानीय पटवारी या तहसीलदार द्वारा होगा"],
+      "marathi": ["pmkisan.gov.in वर जा", "'शेतकरी कोपरा' वर क्लिक करा", "'नवीन शेतकरी नोंदणी' निवडा", "ग्रामीण किंवा शहरी शेतकरी निवडा", "आधार क्रमांक टाका आणि तुमचे राज्य निवडा", "वैयक्तिक, बँक आणि जमीन तपशील भरा", "फॉर्म सबमिट करा — पडताळणी स्थानिक पटवारी किंवा तहसीलदारांकडून होईल"]
+    },
+    "documents_required": {
+      "english": ["Aadhaar card", "Bank passbook (account number and IFSC code)", "Land ownership documents (7/12 extract or Khasra-Khatauni)", "Mobile number linked to Aadhaar"],
+      "hindi": ["आधार कार्ड", "बैंक पासबुक (खाता नंबर और IFSC कोड)", "भूमि स्वामित्व दस्तावेज़ (7/12 या खसरा-खतौनी)", "आधार से जुड़ा मोबाइल नंबर"],
+      "marathi": ["आधार कार्ड", "बँक पासबुक (खाते क्रमांक आणि IFSC कोड)", "जमीन मालकी कागदपत्रे (7/12 उतारा किंवा खसरा-खतौनी)", "आधारशी जोडलेला मोबाइल क्रमांक"]
+    },
+    "official_link": "https://pmkisan.gov.in/RegistrationForm.aspx"
+  },
+  {
+    "intent": "beneficiary_list_pmkisan",
+    "scheme": "PM Kisan",
+    "title": { "english": "Check PM Kisan Beneficiary List", "hindi": "PM किसान लाभार्थी सूची देखें", "marathi": "PM किसान लाभार्थी यादी तपासा" },
+    "description": { "english": "You can check the list of PM Kisan beneficiaries in your village or district on the official portal.", "hindi": "आप आधिकारिक पोर्टल पर अपने गांव या जिले के PM किसान लाभार्थियों की सूची देख सकते हैं।", "marathi": "अधिकृत पोर्टलवर तुमच्या गाव किंवा जिल्ह्यातील PM किसान लाभार्थ्यांची यादी तपासता येते." },
+    "steps": {
+      "english": ["Visit pmkisan.gov.in", "Click on 'Farmer Corner'", "Select 'Beneficiary List'", "Choose your State, District, Sub-District, Block, and Village", "Click 'Get Report' to view the complete list"],
+      "hindi": ["pmkisan.gov.in पर जाएं", "'किसान कोना' पर क्लिक करें", "'लाभार्थी सूची' चुनें", "अपना राज्य, जिला, उप-जिला, ब्लॉक और गांव चुनें", "'रिपोर्ट प्राप्त करें' पर क्लिक करें"],
+      "marathi": ["pmkisan.gov.in वर जा", "'शेतकरी कोपरा' वर क्लिक करा", "'लाभार्थी यादी' निवडा", "तुमचे राज्य, जिल्हा, उप-जिल्हा, ब्लॉक आणि गाव निवडा", "'अहवाल मिळवा' वर क्लिक करा"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx"
+  },
+  {
+    "intent": "eligibility_pmkisan",
+    "scheme": "PM Kisan",
+    "title": { "english": "PM Kisan Eligibility Criteria", "hindi": "PM किसान पात्रता मानदंड", "marathi": "PM किसान पात्रता निकष" },
+    "description": { "english": "PM Kisan is available to all small and marginal farmer families who own cultivable land.", "hindi": "PM किसान योजना उन सभी छोटे और सीमांत किसान परिवारों के लिए है जिनके पास खेती योग्य भूमि है।", "marathi": "PM किसान योजना शेतजमीन असलेल्या सर्व अल्प व सीमांत शेतकरी कुटुंबांसाठी आहे." },
+    "steps": {
+      "english": ["You must be a farmer who owns cultivable agricultural land", "Your family should not have any current or former government employee (Class I/II)", "You should not be a current or former MP, MLA, or Mayor", "You should not be a professional (doctor, engineer, lawyer, CA) or income tax payer", "Institutional landholders are not eligible"],
+      "hindi": ["आपके पास खेती योग्य भूमि होनी चाहिए", "आपके परिवार में कोई सरकारी कर्मचारी (श्रेणी I/II) नहीं होना चाहिए", "आप सांसद, विधायक या महापौर नहीं होने चाहिए", "आप डॉक्टर, इंजीनियर, वकील, CA या आयकर दाता नहीं होने चाहिए", "संस्थागत भूमि धारक पात्र नहीं हैं"],
+      "marathi": ["तुमच्याकडे शेतीयोग्य जमीन असणे आवश्यक आहे", "तुमच्या कुटुंबात कोणी सरकारी कर्मचारी (वर्ग I/II) नसावे", "तुम्ही खासदार, आमदार किंवा महापौर नसावे", "तुम्ही डॉक्टर, इंजिनिअर, वकील, CA किंवा आयकर भरणारे नसावे", "संस्थात्मक जमीनधारक पात्र नाहीत"]
+    },
+    "documents_required": {
+      "english": ["Aadhaar card", "Land records proving ownership", "Bank account details"],
+      "hindi": ["आधार कार्ड", "भूमि स्वामित्व के दस्तावेज़", "बैंक खाता विवरण"],
+      "marathi": ["आधार कार्ड", "जमीन मालकीचे कागदपत्र", "बँक खाते तपशील"]
+    },
+    "official_link": "https://pmkisan.gov.in"
+  },
+  {
+    "intent": "documents_pmkisan",
+    "scheme": "PM Kisan",
+    "title": { "english": "Documents Required for PM Kisan", "hindi": "PM किसान के लिए आवश्यक दस्तावेज़", "marathi": "PM किसानसाठी आवश्यक कागदपत्रे" },
+    "description": { "english": "The following documents are needed to register or verify your PM Kisan application.", "hindi": "PM किसान आवेदन के पंजीकरण या सत्यापन के लिए निम्नलिखित दस्तावेज़ आवश्यक हैं।", "marathi": "PM किसान अर्जाच्या नोंदणी किंवा पडताळणीसाठी खालील कागदपत्रे आवश्यक आहेत." },
+    "steps": {
+      "english": ["Keep all documents ready before starting registration", "Ensure your Aadhaar is linked to your bank account", "Land records must be in your name or your family's name", "Upload or submit at your local CSC if needed"],
+      "hindi": ["पंजीकरण से पहले सभी दस्तावेज़ तैयार रखें", "आधार बैंक खाते से जुड़ा हो", "भूमि रिकॉर्ड आपके नाम पर हो", "जरूरत पड़े तो नजदीकी CSC केंद्र पर जमा करें"],
+      "marathi": ["नोंदणीपूर्वी सर्व कागदपत्रे तयार ठेवा", "आधार बँक खात्याशी जोडलेला असावा", "जमीन नोंदी तुमच्या नावावर असाव्यात", "आवश्यक असल्यास जवळच्या CSC केंद्रावर जमा करा"]
+    },
+    "documents_required": {
+      "english": ["Aadhaar card (mandatory)", "Bank passbook with account number and IFSC", "Land ownership document (7/12 Utara or Khasra-Khatauni)", "Mobile number", "Passport-size photograph"],
+      "hindi": ["आधार कार्ड (अनिवार्य)", "बैंक पासबुक (खाता नंबर और IFSC के साथ)", "भूमि स्वामित्व दस्तावेज़ (7/12 उतारा या खसरा-खतौनी)", "मोबाइल नंबर", "पासपोर्ट साइज फोटो"],
+      "marathi": ["आधार कार्ड (अनिवार्य)", "बँक पासबुक (खाते क्रमांक आणि IFSC सह)", "जमीन मालकी कागदपत्र (7/12 उतारा किंवा खसरा-खतौनी)", "मोबाइल क्रमांक", "पासपोर्ट आकाराचा फोटो"]
+    },
+    "official_link": "https://pmkisan.gov.in"
+  },
+  {
+    "intent": "update_aadhaar_pmkisan",
+    "scheme": "PM Kisan",
+    "title": { "english": "Update Aadhaar in PM Kisan", "hindi": "PM किसान में आधार अपडेट करें", "marathi": "PM किसानमध्ये आधार अपडेट करा" },
+    "description": { "english": "If your Aadhaar is not linked or has errors in PM Kisan, you can update it through the portal or local CSC.", "hindi": "यदि आपका आधार PM किसान में गलत है या जुड़ा नहीं है, तो पोर्टल या नजदीकी CSC से अपडेट करें।", "marathi": "जर तुमचा आधार PM किसानमध्ये चुकीचा असेल किंवा जोडलेला नसेल, तर पोर्टल किंवा जवळच्या CSC द्वारे अपडेट करा." },
+    "steps": {
+      "english": ["Visit pmkisan.gov.in", "Click on 'Farmer Corner'", "Select 'Edit Aadhaar Failure Records'", "Enter your Aadhaar number and captcha", "Update your correct Aadhaar details", "Or visit your nearest CSC for assisted update"],
+      "hindi": ["pmkisan.gov.in पर जाएं", "'किसान कोना' पर क्लिक करें", "'आधार विफलता रिकॉर्ड संपादित करें' चुनें", "आधार नंबर और कैप्चा दर्ज करें", "सही आधार विवरण अपडेट करें", "या नजदीकी CSC केंद्र पर जाकर सहायता लें"],
+      "marathi": ["pmkisan.gov.in वर जा", "'शेतकरी कोपरा' वर क्लिक करा", "'आधार अयशस्वी नोंदी संपादित करा' निवडा", "आधार क्रमांक आणि कॅप्चा टाका", "योग्य आधार तपशील अपडेट करा", "किंवा जवळच्या CSC केंद्रावर जाऊन मदत घ्या"]
+    },
+    "documents_required": {
+      "english": ["Aadhaar card", "Registered mobile number"],
+      "hindi": ["आधार कार्ड", "पंजीकृत मोबाइल नंबर"],
+      "marathi": ["आधार कार्ड", "नोंदणीकृत मोबाइल क्रमांक"]
+    },
+    "official_link": "https://pmkisan.gov.in/UpdateAadharNoByFarmer.aspx"
+  },
+  {
+    "intent": "apply_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": { "english": "How to Apply for Ladki Bahin Yojana", "hindi": "लाडकी बहीण योजना के लिए आवेदन कैसे करें", "marathi": "लाडकी बहीण योजनेसाठी अर्ज कसा करावा" },
+    "description": { "english": "Mukhyamantri Majhi Ladki Bahin Yojana provides Rs. 1500 per month to eligible women in Maharashtra.", "hindi": "मुख्यमंत्री माझी लाडकी बहीण योजना महाराष्ट्र की पात्र महिलाओं को प्रति माह 1500 रुपये प्रदान करती है।", "marathi": "मुख्यमंत्री माझी लाडकी बहीण योजना महाराष्ट्रातील पात्र महिलांना दरमहा 1500 रुपये देते." },
+    "steps": {
+      "english": ["Visit nari.maharashtra.gov.in or use the Nari Shakti Doot app", "Register with your mobile number", "Fill in the application form with personal and bank details", "Upload required documents", "Submit the form — you will receive an application reference number", "Or visit your nearest Anganwadi centre for offline application"],
+      "hindi": ["nari.maharashtra.gov.in पर जाएं या नारी शक्ति दूत ऐप उपयोग करें", "अपने मोबाइल नंबर से पंजीकरण करें", "व्यक्तिगत और बैंक विवरण भरें", "आवश्यक दस्तावेज़ अपलोड करें", "फॉर्म जमा करें — आवेदन संदर्भ नंबर मिलेगा", "या नजदीकी आंगनवाड़ी केंद्र पर ऑफलाइन आवेदन करें"],
+      "marathi": ["nari.maharashtra.gov.in वर जा किंवा नारी शक्ती दूत अॅप वापरा", "तुमच्या मोबाइल क्रमांकाने नोंदणी करा", "वैयक्तिक आणि बँक तपशील भरा", "आवश्यक कागदपत्रे अपलोड करा", "फॉर्म सबमिट करा — अर्ज संदर्भ क्रमांक मिळेल", "किंवा जवळच्या अंगणवाडी केंद्रावर ऑफलाइन अर्ज करा"]
+    },
+    "documents_required": {
+      "english": ["Aadhaar card", "Bank passbook", "Domicile/residence proof (Maharashtra)", "Yellow or Orange ration card (preferred)", "Passport-size photograph", "Age proof (birth certificate or school certificate)"],
+      "hindi": ["आधार कार्ड", "बैंक पासबुक", "अधिवास/निवास प्रमाण (महाराष्ट्र)", "पीला या नारंगी राशन कार्ड (प्राथमिकता)", "पासपोर्ट साइज फोटो", "आयु प्रमाण (जन्म प्रमाण पत्र या स्कूल प्रमाण पत्र)"],
+      "marathi": ["आधार कार्ड", "बँक पासबुक", "अधिवास/रहिवास प्रमाण (महाराष्ट्र)", "पिवळे किंवा नारंगी रेशन कार्ड (प्राधान्य)", "पासपोर्ट आकाराचा फोटो", "वय पुरावा (जन्म दाखला किंवा शाळा प्रमाणपत्र)"]
+    },
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "eligibility_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": { "english": "Eligibility for Ladki Bahin Yojana", "hindi": "लाडकी बहीण योजना की पात्रता", "marathi": "लाडकी बहीण योजनेची पात्रता" },
+    "description": { "english": "To receive Rs. 1500 per month, women must meet the following eligibility criteria.", "hindi": "प्रति माह 1500 रुपये प्राप्त करने के लिए महिलाओं को निम्नलिखित पात्रता मानदंड पूरे करने होंगे।", "marathi": "दरमहा 1500 रुपये मिळवण्यासाठी महिलांनी खालील पात्रता निकष पूर्ण करणे आवश्यक आहे." },
+    "steps": {
+      "english": ["You must be a woman aged between 21 and 65 years", "You must be a resident of Maharashtra", "Your family's annual income must be below Rs. 2.5 lakh", "You must not be a government employee or income tax payer", "You must have a valid Aadhaar-linked bank account", "Yellow, Orange, or White (non-APL) ration card holders are eligible"],
+      "hindi": ["आपकी आयु 21 से 65 वर्ष के बीच होनी चाहिए", "आप महाराष्ट्र की निवासी होनी चाहिए", "परिवार की वार्षिक आय 2.5 लाख रुपये से कम होनी चाहिए", "आप सरकारी कर्मचारी या आयकर दाता नहीं होनी चाहिए", "आधार से जुड़ा बैंक खाता होना चाहिए", "पीले, नारंगी या सफेद राशन कार्ड वाली महिलाएं पात्र हैं"],
+      "marathi": ["तुमचे वय 21 ते 65 वर्षांच्या दरम्यान असावे", "तुम्ही महाराष्ट्राच्या रहिवासी असणे आवश्यक आहे", "कुटुंबाचे वार्षिक उत्पन्न 2.5 लाख रुपयांपेक्षा कमी असावे", "तुम्ही सरकारी कर्मचारी किंवा आयकर भरणारे नसावे", "आधारशी जोडलेले बँक खाते असणे आवश्यक आहे", "पिवळे, नारंगी किंवा पांढरे रेशन कार्ड असलेल्या महिला पात्र आहेत"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "documents_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": { "english": "Documents Required for Ladki Bahin Yojana", "hindi": "लाडकी बहीण योजना के लिए आवश्यक दस्तावेज़", "marathi": "लाडकी बहीण योजनेसाठी आवश्यक कागदपत्रे" },
+    "description": { "english": "Keep the following documents ready before applying for Ladki Bahin Yojana.", "hindi": "लाडकी बहीण योजना के लिए आवेदन से पहले ये दस्तावेज़ तैयार रखें।", "marathi": "लाडकी बहीण योजनेसाठी अर्ज करण्यापूर्वी ही कागदपत्रे तयार ठेवा." },
+    "steps": {
+      "english": ["Ensure Aadhaar is linked to your bank account before applying", "Domicile certificate must confirm Maharashtra residency", "Ration card determines your priority category"],
+      "hindi": ["आवेदन से पहले आधार को बैंक खाते से लिंक करें", "अधिवास प्रमाण पत्र महाराष्ट्र में निवास की पुष्टि करे", "राशन कार्ड प्राथमिकता श्रेणी निर्धारित करता है"],
+      "marathi": ["अर्ज करण्यापूर्वी आधार बँक खात्याशी जोडा", "अधिवास प्रमाणपत्र महाराष्ट्रातील रहिवासाची पुष्टी करावे", "रेशन कार्ड प्राधान्य श्रेणी ठरवते"]
+    },
+    "documents_required": {
+      "english": ["Aadhaar card (mandatory)", "Bank passbook (Aadhaar-linked account)", "Maharashtra domicile certificate or residence proof", "Ration card (Yellow/Orange preferred)", "Income certificate (below Rs. 2.5 lakh annually)", "Age proof", "Passport-size photograph"],
+      "hindi": ["आधार कार्ड (अनिवार्य)", "बैंक पासबुक (आधार से जुड़ा खाता)", "महाराष्ट्र अधिवास प्रमाण पत्र", "राशन कार्ड (पीला/नारंगी प्राथमिकता)", "आय प्रमाण पत्र (वार्षिक 2.5 लाख से कम)", "आयु प्रमाण", "पासपोर्ट साइज फोटो"],
+      "marathi": ["आधार कार्ड (अनिवार्य)", "बँक पासबुक (आधारशी जोडलेले खाते)", "महाराष्ट्र अधिवास प्रमाणपत्र", "रेशन कार्ड (पिवळे/नारंगी प्राधान्य)", "उत्पन्न प्रमाणपत्र (वार्षिक 2.5 लाखांपेक्षा कमी)", "वय पुरावा", "पासपोर्ट आकाराचा फोटो"]
+    },
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "status_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": { "english": "Check Ladki Bahin Application Status", "hindi": "लाडकी बहीण आवेदन स्थिति जांचें", "marathi": "लाडकी बहीण अर्जाची स्थिती तपासा" },
+    "description": { "english": "You can check your Ladki Bahin application status online through the official portal or the Nari Shakti Doot app.", "hindi": "आप आधिकारिक पोर्टल या नारी शक्ति दूत ऐप के माध्यम से अपनी आवेदन स्थिति देख सकती हैं।", "marathi": "अधिकृत पोर्टल किंवा नारी शक्ती दूत अॅपद्वारे तुमच्या अर्जाची स्थिती तपासता येते." },
+    "steps": {
+      "english": ["Visit nari.maharashtra.gov.in", "Click on 'Application Status'", "Enter your registered mobile number or application reference number", "Submit to view your current status", "If approved, amount will be credited to your Aadhaar-linked bank account"],
+      "hindi": ["nari.maharashtra.gov.in पर जाएं", "'आवेदन स्थिति' पर क्लिक करें", "पंजीकृत मोबाइल नंबर या आवेदन संदर्भ नंबर दर्ज करें", "वर्तमान स्थिति देखें", "स्वीकृत होने पर राशि सीधे बैंक खाते में जमा होगी"],
+      "marathi": ["nari.maharashtra.gov.in वर जा", "'अर्जाची स्थिती' वर क्लिक करा", "नोंदणीकृत मोबाइल क्रमांक किंवा अर्ज संदर्भ क्रमांक टाका", "सध्याची स्थिती पाहा", "मंजूर झाल्यास रक्कम थेट बँक खात्यात जमा होईल"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "benefits_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": { "english": "Benefits of Ladki Bahin Yojana", "hindi": "लाडकी बहीण योजना के लाभ", "marathi": "लाडकी बहीण योजनेचे फायदे" },
+    "description": { "english": "Mukhyamantri Majhi Ladki Bahin Yojana provides direct financial assistance to eligible women in Maharashtra.", "hindi": "मुख्यमंत्री माझी लाडकी बहीण योजना महाराष्ट्र की पात्र महिलाओं को सीधी वित्तीय सहायता प्रदान करती है।", "marathi": "मुख्यमंत्री माझी लाडकी बहीण योजना महाराष्ट्रातील पात्र महिलांना थेट आर्थिक सहाय्य देते." },
+    "steps": {
+      "english": ["Eligible women receive Rs. 1500 per month directly to their bank account", "Amount is transferred via Direct Benefit Transfer (DBT)", "Payment is made every month after successful verification", "No middleman — money goes directly to your Aadhaar-linked account"],
+      "hindi": ["पात्र महिलाओं को प्रति माह 1500 रुपये सीधे बैंक खाते में मिलते हैं", "राशि DBT के माध्यम से भेजी जाती है", "हर महीने सत्यापन के बाद भुगतान होता है", "कोई बिचौलिया नहीं — पैसा सीधे आधार से जुड़े खाते में जाता है"],
+      "marathi": ["पात्र महिलांना दरमहा 1500 रुपये थेट बँक खात्यात मिळतात", "रक्कम DBT द्वारे पाठवली जाते", "दर महिन्याला पडताळणीनंतर पेमेंट होते", "कोणताही मध्यस्थ नाही — पैसे थेट आधारशी जोडलेल्या खात्यात जातात"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "last_date_ladki_bahin",
+    "scheme": "Ladki Bahin Yojana",
+    "title": { "english": "Last Date to Apply for Ladki Bahin Yojana", "hindi": "लाडकी बहीण योजना के लिए आवेदन की अंतिम तिथि", "marathi": "लाडकी बहीण योजनेसाठी अर्जाची अंतिम तारीख" },
+    "description": { "english": "The application window is announced periodically by the Maharashtra government. Check the official portal for the latest deadline.", "hindi": "आवेदन की समय-सीमा महाराष्ट्र सरकार द्वारा समय-समय पर घोषित की जाती है। नवीनतम तिथि के लिए पोर्टल देखें।", "marathi": "अर्जाची मुदत महाराष्ट्र शासनाकडून वेळोवेळी जाहीर केली जाते. नवीनतम तारखेसाठी पोर्टल तपासा." },
+    "steps": {
+      "english": ["Visit nari.maharashtra.gov.in for the latest application dates", "The scheme was launched in 2024 — applications are accepted in batches", "If the portal is open, apply immediately", "For offline applications, visit your nearest Anganwadi or Seva Kendra"],
+      "hindi": ["नवीनतम तिथियों के लिए nari.maharashtra.gov.in पर जाएं", "योजना 2024 में शुरू हुई — आवेदन बैच में स्वीकार होते हैं", "पोर्टल खुला हो तो तुरंत आवेदन करें", "ऑफलाइन के लिए नजदीकी आंगनवाड़ी या सेवा केंद्र जाएं"],
+      "marathi": ["नवीनतम तारखांसाठी nari.maharashtra.gov.in वर जा", "योजना 2024 मध्ये सुरू झाली — अर्ज बॅचमध्ये स्वीकारले जातात", "पोर्टल उघडे असल्यास लगेच अर्ज करा", "ऑफलाइनसाठी जवळच्या अंगणवाडी किंवा सेवा केंद्रावर जा"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://nari.maharashtra.gov.in"
+  },
+  {
+    "intent": "apply_subsidy_mahadbt",
+    "scheme": "MahaDBT",
+    "title": { "english": "How to Apply for Subsidy on MahaDBT", "hindi": "MahaDBT पर अनुदान के लिए आवेदन कैसे करें", "marathi": "MahaDBT वर अनुदानासाठी अर्ज कसा करावा" },
+    "description": { "english": "MahaDBT allows farmers to apply for agricultural subsidies online for equipment, seeds, irrigation, and more.", "hindi": "MahaDBT किसानों को उपकरण, बीज, सिंचाई आदि के लिए ऑनलाइन कृषि अनुदान हेतु आवेदन करने की सुविधा देता है।", "marathi": "MahaDBT शेतकऱ्यांना यंत्रे, बियाणे, सिंचन इत्यादींसाठी ऑनलाइन कृषी अनुदानासाठी अर्ज करण्याची सुविधा देते." },
+    "steps": {
+      "english": ["Visit mahadbt.maharashtra.gov.in", "Register with your Aadhaar number and mobile number", "Login to your MahaDBT account", "Click on 'Farmer Schemes' and select the subsidy", "Fill in the application form with land, bank, and personal details", "Upload required documents", "Submit and note your application reference number"],
+      "hindi": ["mahadbt.maharashtra.gov.in पर जाएं", "आधार नंबर और मोबाइल नंबर से पंजीकरण करें", "MahaDBT खाते में लॉगिन करें", "'किसान योजनाएं' पर क्लिक करें और अनुदान चुनें", "भूमि, बैंक और व्यक्तिगत जानकारी भरें", "दस्तावेज़ अपलोड करें", "जमा करें और संदर्भ नंबर नोट करें"],
+      "marathi": ["mahadbt.maharashtra.gov.in वर जा", "आधार क्रमांक आणि मोबाइल क्रमांकाने नोंदणी करा", "MahaDBT खात्यात लॉगिन करा", "'शेतकरी योजना' वर क्लिक करा आणि अनुदान निवडा", "जमीन, बँक आणि वैयक्तिक तपशील भरा", "कागदपत्रे अपलोड करा", "सबमिट करा आणि संदर्भ क्रमांक नोंद करा"]
+    },
+    "documents_required": {
+      "english": ["Aadhaar card", "7/12 land extract", "8A land record", "Bank passbook", "Caste certificate (if applicable)", "Quotation from registered supplier (for equipment subsidies)"],
+      "hindi": ["आधार कार्ड", "7/12 भूमि उतारा", "8A भूमि रिकॉर्ड", "बैंक पासबुक", "जाति प्रमाण पत्र (यदि लागू हो)", "पंजीकृत आपूर्तिकर्ता से कोटेशन (उपकरण अनुदान के लिए)"],
+      "marathi": ["आधार कार्ड", "7/12 जमीन उतारा", "8A जमीन नोंद", "बँक पासबुक", "जात प्रमाणपत्र (लागू असल्यास)", "नोंदणीकृत पुरवठादाराकडून कोटेशन (यंत्र अनुदानासाठी)"]
+    },
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  },
+  {
+    "intent": "subsidy_status_mahadbt",
+    "scheme": "MahaDBT",
+    "title": { "english": "Check MahaDBT Subsidy Application Status", "hindi": "MahaDBT अनुदान आवेदन स्थिति जांचें", "marathi": "MahaDBT अनुदान अर्जाची स्थिती तपासा" },
+    "description": { "english": "You can track the status of your MahaDBT subsidy application after submission.", "hindi": "सबमिट करने के बाद आप MahaDBT अनुदान आवेदन की स्थिति ट्रैक कर सकते हैं।", "marathi": "सबमिट केल्यानंतर तुम्ही MahaDBT अनुदान अर्जाची स्थिती ट्रॅक करू शकता." },
+    "steps": {
+      "english": ["Visit mahadbt.maharashtra.gov.in", "Login with your registered mobile number and password", "Go to 'Application Status' or 'My Applications'", "Select the scheme you applied for", "View current status — Pending, Under Review, Approved, or Disbursed"],
+      "hindi": ["mahadbt.maharashtra.gov.in पर जाएं", "मोबाइल नंबर और पासवर्ड से लॉगिन करें", "'आवेदन स्थिति' या 'मेरे आवेदन' पर जाएं", "जिस योजना के लिए आवेदन किया वह चुनें", "वर्तमान स्थिति देखें — लंबित, समीक्षाधीन, स्वीकृत या वितरित"],
+      "marathi": ["mahadbt.maharashtra.gov.in वर जा", "मोबाइल क्रमांक आणि पासवर्डने लॉगिन करा", "'अर्जाची स्थिती' किंवा 'माझे अर्ज' वर जा", "तुम्ही ज्या योजनेसाठी अर्ज केला ती निवडा", "सध्याची स्थिती पाहा — प्रलंबित, आढावा, मंजूर किंवा वितरित"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  },
+  {
+    "intent": "eligibility_mahadbt",
+    "scheme": "MahaDBT",
+    "title": { "english": "MahaDBT Subsidy Eligibility", "hindi": "MahaDBT अनुदान पात्रता", "marathi": "MahaDBT अनुदान पात्रता" },
+    "description": { "english": "Eligibility varies by scheme on MahaDBT, but the following general criteria apply to most farmer subsidy schemes.", "hindi": "MahaDBT पर पात्रता योजना के अनुसार भिन्न होती है, लेकिन ये सामान्य मानदंड अधिकांश योजनाओं पर लागू होते हैं।", "marathi": "MahaDBT वर पात्रता योजनेनुसार बदलते, परंतु हे सामान्य निकष बहुतेक योजनांना लागू होतात." },
+    "steps": {
+      "english": ["You must be a registered farmer in Maharashtra", "You must own agricultural land (7/12 extract required)", "Your Aadhaar must be linked to your bank account", "Specific schemes may have caste, income, or land size requirements", "You must not have received a similar subsidy in the past (varies by scheme)"],
+      "hindi": ["आप महाराष्ट्र में पंजीकृत किसान होने चाहिए", "आपके पास कृषि भूमि होनी चाहिए (7/12 उतारा आवश्यक)", "आधार बैंक खाते से जुड़ा होना चाहिए", "कुछ योजनाओं में जाति, आय या भूमि आकार की आवश्यकताएं हो सकती हैं", "पहले ऐसा ही अनुदान नहीं लिया हो"],
+      "marathi": ["तुम्ही महाराष्ट्रात नोंदणीकृत शेतकरी असणे आवश्यक आहे", "तुमच्याकडे शेतजमीन असावी (7/12 उतारा आवश्यक)", "आधार बँक खात्याशी जोडलेला असावा", "काही योजनांमध्ये जात, उत्पन्न किंवा जमिनीच्या आकाराच्या आवश्यकता असतात", "यापूर्वी असे अनुदान घेतलेले नसावे"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  },
+  {
+    "intent": "documents_mahadbt",
+    "scheme": "MahaDBT",
+    "title": { "english": "Documents Required for MahaDBT", "hindi": "MahaDBT के लिए आवश्यक दस्तावेज़", "marathi": "MahaDBT साठी आवश्यक कागदपत्रे" },
+    "description": { "english": "The following documents are generally required for applying to any farmer subsidy on MahaDBT.", "hindi": "MahaDBT पर किसी भी किसान अनुदान के लिए आवेदन हेतु ये दस्तावेज़ आमतौर पर आवश्यक होते हैं।", "marathi": "MahaDBT वर कोणत्याही शेतकरी अनुदानासाठी अर्ज करताना ही कागदपत्रे सामान्यतः आवश्यक असतात." },
+    "steps": {
+      "english": ["Keep all documents scanned and ready before starting the application", "Documents must be uploaded in JPG or PDF format", "File size should be under 200KB per document"],
+      "hindi": ["आवेदन से पहले सभी दस्तावेज़ स्कैन करके तैयार रखें", "दस्तावेज़ JPG या PDF में अपलोड करें", "प्रत्येक दस्तावेज़ का फ़ाइल आकार 200KB से कम हो"],
+      "marathi": ["अर्जापूर्वी सर्व कागदपत्रे स्कॅन करून तयार ठेवा", "कागदपत्रे JPG किंवा PDF स्वरूपात अपलोड करावी", "प्रत्येक कागदपत्राचा फाइल आकार 200KB पेक्षा कमी असावा"]
+    },
+    "documents_required": {
+      "english": ["Aadhaar card", "7/12 land extract (Satbara Utara)", "8A land record", "Bank passbook (with IFSC and account number)", "Caste certificate (SC/ST/OBC applicants)", "Income certificate (if required by specific scheme)", "Supplier quotation (for machinery/equipment subsidy)", "Passport-size photograph"],
+      "hindi": ["आधार कार्ड", "7/12 भूमि उतारा (सातबारा उतारा)", "8A भूमि रिकॉर्ड", "बैंक पासबुक (IFSC और खाता नंबर के साथ)", "जाति प्रमाण पत्र (SC/ST/OBC के लिए)", "आय प्रमाण पत्र (विशिष्ट योजना के लिए)", "आपूर्तिकर्ता कोटेशन (मशीनरी/उपकरण अनुदान के लिए)", "पासपोर्ट साइज फोटो"],
+      "marathi": ["आधार कार्ड", "7/12 जमीन उतारा (सातबारा उतारा)", "8A जमीन नोंद", "बँक पासबुक (IFSC आणि खाते क्रमांकासह)", "जात प्रमाणपत्र (SC/ST/OBC अर्जदारांसाठी)", "उत्पन्न प्रमाणपत्र (विशिष्ट योजनेसाठी)", "पुरवठादार कोटेशन (यंत्रसामग्री/उपकरण अनुदानासाठी)", "पासपोर्ट आकाराचा फोटो"]
+    },
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  },
+  {
+    "intent": "scheme_information_mahadbt",
+    "scheme": "MahaDBT",
+    "title": { "english": "Schemes Available on MahaDBT Portal", "hindi": "MahaDBT पोर्टल पर उपलब्ध योजनाएं", "marathi": "MahaDBT पोर्टलवर उपलब्ध योजना" },
+    "description": { "english": "MahaDBT provides access to multiple government subsidy schemes for farmers in Maharashtra under various departments.", "hindi": "MahaDBT विभिन्न विभागों के अंतर्गत महाराष्ट्र के किसानों के लिए कई सरकारी अनुदान योजनाओं तक पहुंच देता है।", "marathi": "MahaDBT विविध विभागांअंतर्गत महाराष्ट्रातील शेतकऱ्यांसाठी अनेक सरकारी अनुदान योजनांपर्यंत प्रवेश देते." },
+    "steps": {
+      "english": ["Visit mahadbt.maharashtra.gov.in", "Click on 'Farmer Schemes' to see the full list", "Schemes include subsidies for: agricultural equipment, drip/sprinkler irrigation, seeds, fertilizers, greenhouses, and more", "Each scheme has separate eligibility and document requirements", "You can apply for multiple schemes if you meet individual criteria"],
+      "hindi": ["mahadbt.maharashtra.gov.in पर जाएं", "पूरी सूची देखने के लिए 'किसान योजनाएं' पर क्लिक करें", "योजनाओं में कृषि उपकरण, ड्रिप सिंचाई, बीज, उर्वरक, ग्रीनहाउस आदि शामिल हैं", "प्रत्येक योजना की अलग पात्रता और दस्तावेज़ आवश्यकताएं हैं", "व्यक्तिगत मानदंड पूरे करने पर कई योजनाओं के लिए आवेदन कर सकते हैं"],
+      "marathi": ["mahadbt.maharashtra.gov.in वर जा", "संपूर्ण यादी पाहण्यासाठी 'शेतकरी योजना' वर क्लिक करा", "योजनांमध्ये कृषी यंत्रे, ठिबक सिंचन, बियाणे, खते, हरितगृह इत्यादींचा समावेश आहे", "प्रत्येक योजनेच्या स्वतंत्र पात्रता आणि कागदपत्र आवश्यकता आहेत", "वैयक्तिक निकष पूर्ण केल्यास अनेक योजनांसाठी अर्ज करता येतो"]
+    },
+    "documents_required": { "english": [], "hindi": [], "marathi": [] },
+    "official_link": "https://mahadbt.maharashtra.gov.in/Farmer/schemeDetails"
+  },
+  {
+    "intent": "login_help_mahadbt",
+    "scheme": "MahaDBT",
+    "title": { "english": "Login Help for MahaDBT Portal", "hindi": "MahaDBT पोर्टल लॉगिन सहायता", "marathi": "MahaDBT पोर्टल लॉगिन मदत" },
+    "description": { "english": "If you are unable to login to MahaDBT, follow these steps to recover your account or reset your password.", "hindi": "यदि आप MahaDBT में लॉगिन नहीं कर पा रहे हैं, तो खाता पुनर्प्राप्त करने या पासवर्ड रीसेट करने के लिए ये चरण अपनाएं।", "marathi": "जर तुम्ही MahaDBT मध्ये लॉगिन करू शकत नसाल, तर खाते पुनर्प्राप्त करण्यासाठी किंवा पासवर्ड रीसेट करण्यासाठी हे चरण अनुसरा." },
+    "steps": {
+      "english": ["Visit mahadbt.maharashtra.gov.in", "Click on 'Login' and then 'Forgot Password'", "Enter your registered mobile number or Aadhaar number", "An OTP will be sent to your registered mobile number", "Enter the OTP and set a new password", "If your mobile number has changed, visit your nearest CSC or Agriculture office", "For new registration, click 'New Applicant Registration' on the homepage"],
+      "hindi": ["mahadbt.maharashtra.gov.in पर जाएं", "'लॉगिन' पर क्लिक करें फिर 'पासवर्ड भूल गए' चुनें", "पंजीकृत मोबाइल नंबर या आधार नंबर दर्ज करें", "पंजीकृत मोबाइल पर OTP आएगा", "OTP दर्ज करें और नया पासवर्ड सेट करें", "मोबाइल नंबर बदल गया हो तो नजदीकी CSC या कृषि कार्यालय जाएं", "नए पंजीकरण के लिए होमपेज पर 'नया आवेदक पंजीकरण' पर क्लिक करें"],
+      "marathi": ["mahadbt.maharashtra.gov.in वर जा", "'लॉगिन' वर क्लिक करा आणि 'पासवर्ड विसरलात' निवडा", "नोंदणीकृत मोबाइल क्रमांक किंवा आधार क्रमांक टाका", "नोंदणीकृत मोबाइलवर OTP येईल", "OTP टाका आणि नवीन पासवर्ड सेट करा", "मोबाइल क्रमांक बदलला असल्यास जवळच्या CSC किंवा कृषी कार्यालयात जा", "नवीन नोंदणीसाठी होमपेजवर 'नवीन अर्जदार नोंदणी' वर क्लिक करा"]
+    },
+    "documents_required": {
+      "english": ["Registered mobile number", "Aadhaar number"],
+      "hindi": ["पंजीकृत मोबाइल नंबर", "आधार नंबर"],
+      "marathi": ["नोंदणीकृत मोबाइल क्रमांक", "आधार क्रमांक"]
+    },
+    "official_link": "https://mahadbt.maharashtra.gov.in"
+  }
+]
